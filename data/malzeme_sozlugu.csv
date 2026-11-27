@@ -1,0 +1,100 @@
+grup,malzeme,sutun,desen_sade_metin
+Temel,Un,un,\bun\b|unu\b
+Temel,Yumurta,yumurta,yumurta
+Temel,Süt,sut,\bsut\b|sutu\b
+Temel,Yoğurt,yogurt,yogur[td]
+Temel,Maya,maya,maya
+Temel,Şeker,seker,seker
+Temel,Tereyağı,tereyagi,tereyag
+Temel,Zeytinyağı,zeytinyagi,zeytinyag
+Temel,Sıvı yağ,sivi_yag,sivi yag
+Temel,Salça,salca,salca
+Temel,Limon,limon,limon
+Temel,Sirke,sirke,sirke
+Temel,Ekmek,ekmek,ekmek|ekmeg
+Temel,Yufka,yufka,yufka
+Et ve protein,Kıyma,kiyma,kiyma
+Et ve protein,Kuşbaşı et,kusbasi_et,kusbasi
+Et ve protein,Kuzu eti,kuzu_eti,kuzu
+Et ve protein,Dana eti,dana_eti,dana
+Et ve protein,Tavuk,tavuk,tavuk
+Et ve protein,Sucuk,sucuk,sucuk
+Et ve protein,Pastırma,pastirma,pastirma
+Et ve protein,Kavurma,kavurma,kavurma
+Et ve protein,Balık,balik,balik|hamsi|palamut|uskumru
+Et ve protein,Kuyruk yağı,kuyruk_yagi,kuyruk yag
+Süt ürünleri,Peynir,peynir,peynir
+Süt ürünleri,Lor,lor,\blor\b
+Süt ürünleri,Çökelek,cokelek,cokelek
+Süt ürünleri,Kaymak,kaymak,kaymak
+Süt ürünleri,Ayran,ayran,ayran
+Sebze,Soğan,sogan,sogan
+Sebze,Sarımsak,sarimsak,sarimsak
+Sebze,Domates,domates,domates
+Sebze,Biber,biber,\bbiber|biberi\b|kapya|carliston
+Sebze,Patates,patates,patates
+Sebze,Patlıcan,patlican,patlican
+Sebze,Kabak,kabak,kabak
+Sebze,Havuç,havuc,havuc
+Sebze,Ispanak,ispanak,ispanak
+Sebze,Lahana,lahana,lahana
+Sebze,Pırasa,pirasa,pirasa
+Sebze,Bamya,bamya,bamya
+Sebze,Mantar,mantar,mantar
+Sebze,Maydanoz,maydanoz,maydanoz
+Sebze,Nane,nane,nane
+Sebze,Dereotu,dereotu,dereotu
+Sebze,Karnabahar,karnabahar,karnabahar
+Sebze,Brokoli,brokoli,brokoli
+Sebze,Kereviz,kereviz,kereviz
+Sebze,Turp,turp,\bturp
+Sebze,Taze fasulye,taze_fasulye,taze fasulye
+Sebze,Bezelye,bezelye,bezelye
+Sebze,Semizotu,semizotu,semizotu
+Sebze,Taze soğan,taze_sogan,taze sogan
+Meyve,Karpuz,karpuz,karpuz
+Meyve,Kavun,kavun,kavun
+Meyve,Şeftali,seftali,seftali
+Meyve,Mandalina,mandalina,mandalina
+Meyve,Böğürtlen,bogurtlen,bogurtlen
+Meyve,Ahududu,ahududu,ahududu
+Meyve,Ananas,ananas,ananas
+Meyve,Elma,elma,\belma
+Meyve,Muz,muz,\bmuz
+Meyve,Nar,nar,\bnar\b|nar tane
+Meyve,Erik,erik,\berik
+Meyve,Ayva,ayva,ayva
+Meyve,İncir,incir,incir
+Meyve,Üzüm,uzum,uzum
+Meyve,Portakal,portakal,portakal
+Meyve,Çilek,cilek,cilek
+Meyve,Vişne,visne,visne
+Bakliyat ve tahıl,Pirinç,pirinc,pirinc
+Bakliyat ve tahıl,Bulgur,bulgur,bulgur
+Bakliyat ve tahıl,Mercimek,mercimek,mercimek
+Bakliyat ve tahıl,Nohut,nohut,nohut
+Bakliyat ve tahıl,Fasulye,fasulye,fasulye
+Bakliyat ve tahıl,Dövme buğday,dovme_bugday,dovme|yarma|bugday
+Bakliyat ve tahıl,Erişte,eriste,eriste
+Bakliyat ve tahıl,Makarna,makarna,makarna
+Bakliyat ve tahıl,Mısır unu,misir_unu,misir unu
+Bakliyat ve tahıl,İrmik,irmik,irmik
+Bakliyat ve tahıl,Nişasta,nisasta,nisasta
+Tatlı ve kuruyemiş,Ceviz,ceviz,ceviz
+Tatlı ve kuruyemiş,Fındık,findik,findik
+Tatlı ve kuruyemiş,Antep fıstığı,antep_fistigi,fistik
+Tatlı ve kuruyemiş,Badem,badem,badem
+Tatlı ve kuruyemiş,Tahin,tahin,tahin
+Tatlı ve kuruyemiş,Pekmez,pekmez,pekmez
+Tatlı ve kuruyemiş,Bal,bal,\bbal\b|bali\b
+Tatlı ve kuruyemiş,Tarçın,tarcin,tarcin
+Tatlı ve kuruyemiş,Kakao,kakao,kakao|cikolata
+Tatlı ve kuruyemiş,Susam,susam,susam
+Tatlı ve kuruyemiş,Kuru üzüm,kuru_uzum,kuru uzum
+Tatlı ve kuruyemiş,Kayısı,kayisi,kayisi
+Tatlı ve kuruyemiş,Hindistan cevizi,hindistan_cevizi,hindistan
+Baharat,Kimyon,kimyon,kimyon
+Baharat,Sumak,sumak,sumak
+Baharat,Kekik,kekik,kekik
+Baharat,Nar ekşisi,nar_eksisi,nar eksisi
+Baharat,Acı biber,aci_biber,pul biber|\bisot|maras (pul )?biber|antep (pul |kirmizi )?biber|aci biber|acili biber|kirmizi (toz )?biber|toz biber

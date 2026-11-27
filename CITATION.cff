@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Bu veri setini kullanırsanız lütfen aşağıdaki şekilde atıf yapın ve https://whattowants.com/yiyecek-onerileri/turkiye-mutfak-atlasi/ adresini kaynak gösterin."
+type: dataset
+title: "Türkiye Mutfak Atlası: 81 ilin yöresel yemekleri veri seti"
+version: 1.0.0
+date-released: 2026-11-27
+license: CC-BY-4.0
+authors:
+  - name: whattowants.com
+    website: "https://whattowants.com/"
+url: "https://whattowants.com/yiyecek-onerileri/turkiye-mutfak-atlasi/"
+keywords:
+  - Türk mutfağı
+  - yöresel yemekler
+  - Turkish cuisine
+  - regional cuisine
+  - food culture
+  - gastronomy
+  - Turkey
+  - open data
+abstract: "81 ilin yöresel yemeklerinden 655 yemek ve 971 il–yemek kaydı: bölge, porsiyon, süre, yaklaşık kalori, malzeme listesi ve 99 malzeme işareti. A structured dataset of regional dishes from Turkey's 81 provinces."
