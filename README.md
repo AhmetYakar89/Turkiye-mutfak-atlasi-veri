@@ -1,5 +1,7 @@
 # Türkiye Mutfak Atlası — Açık Veri Seti
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582576.svg)](https://doi.org/10.5281/zenodo.24582576)
+
 **81 ilin yöresel yemekleri: 655 yemek, 971 il–yemek kaydı, 99 malzeme işareti.**
 *Regional cuisine of Turkey's 81 provinces: 655 dishes, 971 province–dish records, 99 ingredient flags. (English summary below.)*
 
@@ -11,7 +13,7 @@ Sürüm 1.0.0 · 27 Kasım 2026 · Lisans: [CC BY 4.0](https://creativecommons.o
 
 ## Atıf
 
-> whattowants.com. (2026). *Türkiye Mutfak Atlası: 81 ilin yöresel yemekleri veri seti* (Sürüm 1.0.0) [Veri seti]. https://doi.org/DOI_BURAYA
+> whattowants.com. (2026). *Türkiye Mutfak Atlası: 81 ilin yöresel yemekleri veri seti* (Sürüm 1.0.0) [Veri seti]. https://doi.org/10.5281/zenodo.24582576
 
 Kullanırken kaynak olarak hem DOI'yi hem de
 https://whattowants.com/yiyecek-onerileri/turkiye-mutfak-atlasi/ adresini gösterin.
@@ -94,4 +96,4 @@ flags. Visual analysis: [Türkiye Mutfak Atlası](https://whattowants.com/yiyece
 Field names are Turkish; see the table above. Licensed CC BY 4.0. Please cite the DOI and link to
 whattowants.com.
 
-> whattowants.com. (2026). *Türkiye Mutfak Atlası: Regional cuisine dataset of Turkey's 81 provinces* (Version 1.0.0) [Data set]. https://doi.org/DOI_BURAYA
+> whattowants.com. (2026). *Türkiye Mutfak Atlası: Regional cuisine dataset of Turkey's 81 provinces* (Version 1.0.0) [Data set]. https://doi.org/10.5281/zenodo.24582576
